@@ -1,0 +1,6 @@
+{
+  "name": "Taco Town",
+  "description": "Run a sunny desert taco diner up front and a secret craft-soda lab underground. A mobile-first dual-layer tycoon game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
